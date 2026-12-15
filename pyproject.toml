@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cmb-egd-core"
+version = "1.1.0"
+description = "Conditional-background evidence-gated annual land-cover sequence decoding"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24,<3"]
+license = {file = "LICENSE"}
+
+[tool.setuptools.packages.find]
+include = ["egd*"]
+
+[project.urls]
+Repository = "https://github.com/13579x/CMB-EGD"
